@@ -12,12 +12,12 @@
     in
     {
       unreproduciblePackages.${system} = {
-        # [ref:unavailable_page]
+        # `unavailable_page` in the article linked from the README
         unavailablePage = builtins.fetchurl {
           url = "https://vine.co/MyUserName";
           sha256 = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";
         };
-        # [ref:random_success]
+        # `random_success` in the article linked from the README
         randomSuccess = pkgs.runCommand "random-success" { } ''
           if [[ "$RANDOM" > 16000 ]]
           then
@@ -26,11 +26,11 @@
             echo "true" > $out
           fi
         '';
-        # [ref:random_output]
+        # `random_output` in the article linked from the README
         randomOutput = pkgs.runCommand "random-output" { } ''
           echo $RANDOM > $out
         '';
-        # [ref:multithreaded_output]
+        # `multithreaded_output` in the article linked from the README
         multithreadedOutput = pkgs.haskellPackages.validity;
       };
 
