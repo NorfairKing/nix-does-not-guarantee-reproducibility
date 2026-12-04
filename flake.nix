@@ -50,7 +50,7 @@
             tagref
           ];
 
-        shellHooks = self.checks.${system}.pre-commit.shellHook;
+        shellHook = self.checks.${system}.pre-commit.shellHook;
       };
 
     };
